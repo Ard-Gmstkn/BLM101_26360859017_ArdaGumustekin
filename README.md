@@ -1,1 +1,14 @@
-# BLM101_26360859017_ArdaGumustekin
+📍PROJE BAŞLIĞI
+
+
+👤Öğrenci Bilgileri
+•Ad:Arda
+•Soyad:Gümüştekin
+•Numara:26360859017
+
+
+🎯 Proje Konusu
+Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler
+
+
+
